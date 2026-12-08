@@ -191,7 +191,7 @@ services:
       - "traefik.http.routers.azure-fhir.entrypoints=web"
 
   fhir-server-for-azure-mssql-db:
-    image: mcr.microsoft.com/mssql/server:2022-latest@sha256:db9a8fe3098b7e8bbde41106bdc7caee942e97124e5fdb71b872ca208de3092d
+    image: mcr.microsoft.com/mssql/server:2022-latest@sha256:aa8b3d8c1fcfbc2613c30c9f47df4cdb83cca7d1af3793809be23d9268dc8aff
     restart: unless-stopped
     profiles:
       - azure
